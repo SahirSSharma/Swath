@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- THESIS: Every observation has a date, a source, and a reviewable interpretation.
+OWN-WORLD: Existing Swath charcoal grid, square controls, cyan evidence, amber limitations.
+STORY: Compare real SAR products, inspect possible matches, record reasoning, export evidence.
+FIRST VIEWPORT: Dataset controls left, a large imagery canvas center, review history right.
+FORM: An extension of the existing map-led Observatory; no replacement visual identity. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swath · Evidence</title>
+  <link rel="stylesheet" href="static/vendor/leaflet.css"><link rel="stylesheet" href="static/observatory.css"><link rel="stylesheet" href="static/evidence.css"><link rel="stylesheet" href="static/site-nav.css">
+  <script defer src="static/vendor/leaflet.js"></script><script defer src="static/evidence-core.js"></script><script defer src="static/evidence.js"></script>
+</head>
+<body>
+<a class="skip" href="#evidence-main">Skip to evidence</a>
+<header class="topbar"><a class="brand" href="./">swath</a><nav class="site-nav" aria-label="Sections"><a href="explorer.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>Explore</span></a><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 19.5 9 8.5l4 6.5 2.5-4 6 8.5z"/></svg><span>Archive</span></a><a href="evidence.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Evidence</span></a></nav><button id="export-evidence" class="export" title="Export evidence dossier (JSON)" disabled>Export</button></header>
+<div id="workspace-message" role="status" aria-live="polite">Loading…</div>
+<div class="evidence-shell">
+<aside class="evidence-rail">
+  <nav aria-label="Evidence workspaces">
+    <button data-workspace="site" aria-pressed="true">Tenerife</button>
+    <button data-workspace="maritime" aria-pressed="false">AIS matching</button>
+    <button data-workspace="cryosphere" aria-pressed="false">Glaciers</button>
+    <button data-workspace="planning" aria-pressed="false">Collection planner</button>
+  </nav>
+</aside>
+<main id="evidence-main">
+<section id="site-panel" data-panel="site">
+  <div class="workspace-heading"><h1>Los Cristianos</h1></div>
+  <div class="controls two"><label>Dates<select id="pair-select"></select></label><label>Layer<select id="layer-select"><option value="compare">Before / after</option><option value="change">ICEYE change</option><option value="coherence">ICEYE coherence</option><option value="before">Before</option><option value="after">After</option></select></label></div>
+  <div class="evidence-map-wrap"><div id="site-map" class="evidence-map" aria-label="Tenerife radar comparison map"></div><div id="site-divider" class="image-divider" aria-hidden="true"></div><span class="side-label before" id="site-before-label" aria-hidden="true">Before</span><span class="side-label after" id="site-after-label" aria-hidden="true">After</span></div>
+  <label id="site-swipe-control" class="swipe-label">Split<input type="range" id="site-swipe" min="0" max="100" value="50" aria-label="Before/after split"></label>
+  <div class="evidence-actions"><button id="site-fit">Reset view</button></div>
+  <details class="reliability"><summary>How reliable is this?</summary><p id="layer-explanation"></p><p>Position and date-to-date alignment not independently checked.</p></details>
+  <details><summary>Sources</summary><div id="site-source"></div><p class="timeline-head" id="timeline-head"></p><ol id="acquisition-timeline" class="timeline"></ol></details>
+</section>
+<section id="maritime-panel" data-panel="maritime" hidden>
+  <div class="workspace-heading"><h1 class="sr-only">AIS matching</h1><span class="tag" id="maritime-origin">Synthetic demo</span></div>
+  <p class="intro" id="maritime-provenance"></p>
+  <div class="controls two"><label>Max distance (m)<input id="distance-gate" type="number" min="50" max="10000" step="50" value="500"></label><label>Max time gap (± min)<input id="time-gate" type="number" min="1" max="120" value="15"></label></div>
+  <p class="gate-error" id="gate-error" role="alert"></p>
+  <p class="layer-note">Nearby is not identity. No match is not proof of concealment.</p>
+  <div class="evidence-map-wrap maritime-wrap"><div id="maritime-map" class="evidence-map" aria-label="AIS matching map"></div></div>
+  <p class="map-legend"><span class="legend-detection">○</span> Observation <span class="legend-ais">•</span> AIS report</p>
+  <div class="table-scroll"><table id="match-table"><thead><tr><th>Observation</th><th>Result</th><th>Candidates</th><th><span class="sr-only">Action</span></th></tr></thead><tbody></tbody></table></div>
+  <div id="match-detail" class="match-detail"></div>
+  <details class="reliability"><summary>How reliable is this?</summary><p>Positions as reported, not extrapolated. Limits are assumptions, not probabilities.</p><p>Includes AIS reported after the observation (hindsight).</p></details>
+  <details><summary>Import JSON</summary><p>Stays in this browser. Max 500 records per list, 1 MB. Format: see example.</p><label>JSON file<input id="maritime-import" type="file" accept="application/json,.json"></label><div class="evidence-actions"><button id="download-demo">Example JSON</button><button id="reset-maritime">Reset to demo</button></div><p id="import-status" role="status"></p></details>
+</section>
+<section id="cryosphere-panel" data-panel="cryosphere" hidden>
+  <div class="workspace-heading"><h1>Himalayan glaciers</h1></div>
+  <p class="intro">Single image: not a measure of retreat or motion.</p>
+  <div class="controls two"><label>Area<select id="cryo-select"></select></label><label class="checkbox-control"><input id="cryo-outlines" type="checkbox" checked>Earlier outlines</label></div>
+  <div class="evidence-map-wrap"><div id="cryo-map" class="evidence-map" aria-label="Himalayan SAR imagery and dated glacier outlines"></div></div>
+  <div class="evidence-actions"><button id="cryo-fit">Reset view</button></div>
+  <p class="layer-note" id="cryo-quality"></p>
+  <details class="reliability"><summary>How reliable is this?</summary><p>Snow, debris and radar geometry can mislead.</p><p>Image position from provider points; not checked.</p></details>
+  <details><summary>Sources</summary><div id="cryo-source"></div></details>
+</section>
+<section id="planning-panel" data-panel="planning" hidden>
+  <div class="workspace-heading"><h1 class="sr-only">Collection planner</h1><span class="tag">Simulation</span></div>
+  <p class="intro">Arithmetic only: no orbit prediction, booking or real tasking.</p>
+  <form id="plan-form">
+    <div class="controls two datetimes"><label>Pass time (UTC)<input name="pass_time" type="datetime-local" value="2026-10-01T12:00" required></label><label>Decision time (UTC)<input name="decision_time" type="datetime-local" value="2026-10-01T11:00" required></label></div>
+    <div class="controls three"><label>Cutoff (min before)<input name="minutes_before" type="number" min="0" max="1440" value="40" required></label><label>Capacity (scenes)<input name="capacity" type="number" min="1" max="100" value="15" required></label><label>Scenes<input name="scenes" type="number" min="1" max="100" value="3" required></label></div>
+    <div class="controls two"><label>Delivery<select name="delivery" id="plan-delivery"><option value="cloud">Cloud</option><option value="edge">EDGE processor</option><option value="antenna">Private antenna</option></select></label><label>Delivery delay (min)<input name="delivery_minutes" id="delivery-minutes" type="number" min="1" max="1440" value="180" required></label></div>
+    <button class="primary" type="submit">Check</button>
+  </form>
+  <div id="plan-result" class="plan-result" role="status"></div>
+  <details><summary>Sources</summary><p>From <a href="https://www.iceye.com/defense-and-intelligence/sar-data/tactical-access" target="_blank" rel="noopener noreferrer">ICEYE Tactical Access ↗</a>: 40-min cutoff, up to 15 scenes per pass; delivery under 3 h (cloud), 1 h (EDGE), minutes (antenna; 15 is illustrative). Not service promises.</p></details>
+</section>
+</main>
+<aside class="review-panel" aria-label="Evidence review">
+  <h2>Review</h2><p class="intro" id="review-subject"></p>
+  <form id="review-form">
+    <div class="controls two"><label>Latitude<input id="review-lat" name="lat" type="number" min="-90" max="90" step="any" required></label><label>Longitude<input id="review-lon" name="lon" type="number" min="-180" max="180" step="any" required></label></div>
+    <label>Verdict<select name="disposition" id="review-outcome"><option value="unresolved">Unresolved</option><option value="meaningful-change">Meaningful change</option><option value="likely-artifact">Likely artifact</option></select></label>
+    <label>Reasoning<textarea name="reason" rows="5" minlength="5" maxlength="3000" required placeholder="What supports it? What else could explain it?"></textarea></label>
+    <button type="submit" class="primary" disabled>Save</button><p id="review-feedback" role="status"></p>
+  </form>
+  <p class="storage-note">Saved in this browser only. Export to keep a copy.</p>
+  <button id="recover-reviews" hidden>Download saved reviews</button><h3>History</h3><div id="review-history"></div>
+</aside>
+</div>
+<footer class="evidence-footer-line">Not affiliated with ICEYE.</footer>
+</body></html>

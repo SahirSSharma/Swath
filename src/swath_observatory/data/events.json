@@ -1,0 +1,315 @@
+[
+  {
+    "id": "observers-1949",
+    "date": "1949-01-24",
+    "date_precision": "day",
+    "category": "politics",
+    "regions": [
+      "siachen",
+      "karakoram"
+    ],
+    "title": "UN observers arrive in Kashmir",
+    "summary": "The first UN military observers arrived to supervise the India–Pakistan ceasefire.",
+    "caveat": "Doesn't settle sovereignty or fix a boundary.",
+    "related": [],
+    "published_date": "1949-01-24",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "un",
+        "title": "UN Peacekeeping",
+        "url": "https://peacekeeping.un.org/en/factsheet/unmogip",
+        "type": "Institutional history"
+      }
+    ]
+  },
+  {
+    "id": "simla-1972",
+    "date": "1972-07-02",
+    "date_precision": "day",
+    "category": "politics",
+    "regions": [
+      "siachen",
+      "karakoram"
+    ],
+    "title": "The Simla Agreement",
+    "summary": "India and Pakistan agreed to respect the Line of Control resulting from the 1971 ceasefire, without prejudicing their respective positions.",
+    "caveat": "Political context, not a territorial ruling.",
+    "related": [
+      "observers-1949"
+    ],
+    "published_date": "1972-07-02",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "simla",
+        "title": "UN Peacemaker",
+        "url": "https://peacemaker.un.org/es/node/9234",
+        "type": "Joint agreement"
+      }
+    ]
+  },
+  {
+    "id": "siachen-1984",
+    "date": "1984-04-01",
+    "date_precision": "month",
+    "category": "military",
+    "regions": [
+      "siachen"
+    ],
+    "title": "The Siachen conflict begins",
+    "summary": "The historical record dates the India–Pakistan conflict over the Siachen area to April 1984.",
+    "caveat": "No current deployment assessed.",
+    "related": [
+      "simla-1972"
+    ],
+    "published_date": "1984-04-01",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "siachen",
+        "title": "Siachen Glacier — historical overview",
+        "url": "https://en.wikipedia.org/wiki/Siachen_Glacier",
+        "type": "Secondary reference"
+      }
+    ]
+  },
+  {
+    "id": "border-1993",
+    "date": "1993-09-07",
+    "date_precision": "day",
+    "category": "politics",
+    "regions": [
+      "ladakh"
+    ],
+    "title": "A framework for border peace",
+    "summary": "India and China signed an agreement to maintain peace and tranquility along the Line of Actual Control while the boundary question remained unresolved.",
+    "caveat": "A commitment, not proof of later compliance.",
+    "related": [],
+    "published_date": "1993-09-07",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "1993",
+        "title": "Stimson Center — treaty text",
+        "url": "https://www.stimson.org/1993/agreement-on-the-maintenance-of-peace-along-the-line-of-actual-control-in-t/",
+        "type": "Joint agreement"
+      },
+      {
+        "id": "china1993",
+        "title": "China Ministry of Foreign Affairs",
+        "url": "https://www.fmprc.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/199309/t19930907_7949320.shtml",
+        "type": "Treaty text in Chinese"
+      }
+    ]
+  },
+  {
+    "id": "gayari-2012",
+    "date": "2012-04-07",
+    "date_precision": "day",
+    "category": "military",
+    "regions": [
+      "siachen"
+    ],
+    "title": "The Gayari avalanche",
+    "summary": "An avalanche struck a Pakistani military camp in the wider Siachen region, burying soldiers and civilian personnel.",
+    "caveat": "Not evidence of a climate cause.",
+    "related": [
+      "siachen-1984"
+    ],
+    "published_date": "2012-04-07",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "gayari",
+        "title": "Gayari avalanche — historical overview",
+        "url": "https://en.wikipedia.org/wiki/2012_Gayari_Sector_avalanche",
+        "type": "Secondary reference"
+      }
+    ]
+  },
+  {
+    "id": "anomaly-2016",
+    "date": "2016-01-07",
+    "date_precision": "day",
+    "category": "cryosphere",
+    "regions": [
+      "siachen",
+      "karakoram"
+    ],
+    "title": "Glaciers do not all move alike",
+    "summary": "NASA illustrated glacier flow and surges using Landsat sequences from 1990–2015. Some Karakoram glaciers advanced while neighboring ice behaved differently.",
+    "caveat": "An advancing front isn't proof of ice gain. Regional patterns don't fit every glacier.",
+    "related": [],
+    "published_date": "2016-01-07",
+    "evidence_type": "published research / observation",
+    "sources": [
+      {
+        "id": "anomaly",
+        "title": "NASA Earth Observatory",
+        "url": "https://science.nasa.gov/earth/earth-observatory/animating-the-karakoram-anomaly-87280/",
+        "type": "Scientific explanation"
+      }
+    ]
+  },
+  {
+    "id": "galwan-2020",
+    "date": "2020-06-15",
+    "date_precision": "day",
+    "category": "military",
+    "regions": [
+      "ladakh"
+    ],
+    "title": "Deadly clash in the Galwan Valley",
+    "summary": "A deadly clash between Indian and Chinese forces marked a major deterioration in the border relationship. Reporting at the time included competing accounts and incomplete casualty information.",
+    "caveat": "Responsibility claims are attributed to their sources.",
+    "related": [
+      "border-1993"
+    ],
+    "published_date": "2020-06-17",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "galwan",
+        "title": "TIME",
+        "url": "https://time.com/5854756/china-india-himalayas-galwan/",
+        "type": "News report"
+      }
+    ]
+  },
+  {
+    "id": "pangong-2021",
+    "date": "2021-02-10",
+    "date_precision": "day",
+    "category": "military",
+    "regions": [
+      "ladakh"
+    ],
+    "title": "Disengagement begins at Pangong Tso",
+    "summary": "Reporting described the start of a phased disengagement around Pangong Tso after the 2020 confrontation. Other issues remained for subsequent talks.",
+    "caveat": "One local step, not a boundary settlement.",
+    "related": [
+      "galwan-2020"
+    ],
+    "published_date": "2021-02-11",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "pangong",
+        "title": "The Indian Express",
+        "url": "https://indianexpress.com/article/india/rajnath-singh-ladakh-standoff-india-china-border-parliament-rajya-sabha-7183871/",
+        "type": "News report"
+      }
+    ]
+  },
+  {
+    "id": "ceasefire-2021",
+    "date": "2021-02-25",
+    "date_precision": "day",
+    "category": "politics",
+    "regions": [
+      "siachen",
+      "karakoram"
+    ],
+    "title": "A renewed ceasefire commitment",
+    "summary": "The Indian and Pakistani militaries jointly announced strict observance of ceasefire agreements from midnight 24–25 February 2021. The UN welcomed the statement.",
+    "caveat": "An announcement, not proof of no later violations.",
+    "related": [
+      "simla-1972"
+    ],
+    "published_date": "2021-02-25",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "ceasefire",
+        "title": "India–Pakistan joint statement, PIB",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1700682&lang=2&reg=48",
+        "type": "Joint statement"
+      },
+      {
+        "id": "un2021",
+        "title": "United Nations in Pakistan",
+        "url": "https://pakistan.un.org/en/113762-media-update-united-nations-pakistan-26-february-2021",
+        "type": "Institutional response"
+      }
+    ]
+  },
+  {
+    "id": "hiwise-2023",
+    "date": "2023-06-01",
+    "date_precision": "month",
+    "category": "cryosphere",
+    "regions": [
+      "siachen",
+      "karakoram",
+      "ladakh"
+    ],
+    "title": "A regional assessment of ice and water",
+    "summary": "ICIMOD published a regional assessment connecting cryosphere change with water, ecosystems, and society across the Hindu Kush Himalaya.",
+    "caveat": "Region-wide findings, not a projection for this area.",
+    "related": [
+      "anomaly-2016"
+    ],
+    "published_date": "2023-06-01",
+    "evidence_type": "published research / observation",
+    "sources": [
+      {
+        "id": "hiwise",
+        "title": "ICIMOD HI-WISE assessment",
+        "url": "https://hkh.icimod.org/hi-wise/hi-wise-report/",
+        "type": "Scientific assessment"
+      }
+    ]
+  },
+  {
+    "id": "siachen-image-2023",
+    "date": "2023-08-15",
+    "date_precision": "day",
+    "category": "cryosphere",
+    "regions": [
+      "siachen"
+    ],
+    "title": "Siachen photographed from orbit",
+    "summary": "An astronaut photograph records the Siachen glacier system and tributaries.",
+    "caveat": "A snapshot, not a measured retreat rate.",
+    "related": [
+      "anomaly-2016"
+    ],
+    "published_date": "2024-03-17",
+    "evidence_type": "published research / observation",
+    "sources": [
+      {
+        "id": "nasa",
+        "title": "NASA Earth Observatory",
+        "url": "https://science.nasa.gov/earth/earth-observatory/siachen-glacier-152572/",
+        "type": "Scientific explanation"
+      }
+    ]
+  },
+  {
+    "id": "pact-2024",
+    "date": "2024-10-21",
+    "date_precision": "day",
+    "category": "politics",
+    "regions": [
+      "ladakh"
+    ],
+    "title": "A new border-patrol agreement is announced",
+    "summary": "India announced an agreement with China on border patrolling following the standoff that began in 2020.",
+    "caveat": "An announcement, not verified implementation.",
+    "related": [
+      "galwan-2020",
+      "pangong-2021"
+    ],
+    "published_date": "2024-10-21",
+    "evidence_type": "documented event",
+    "sources": [
+      {
+        "id": "pact",
+        "title": "Associated Press",
+        "url": "https://apnews.com/article/c7c5fcf61b2378428842207b52b547c3",
+        "type": "News report"
+      }
+    ]
+  }
+]

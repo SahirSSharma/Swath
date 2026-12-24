@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SWATH — fleet desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/console.css" />
+</head>
+<body>
+  <canvas id="globe"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <div class="boot" id="boot">
+    <p class="boot-kicker">FocusFoundry · mock ICAS</p>
+    <h1>SWATH</h1>
+    <p class="boot-sub">The constellation is the product.</p>
+  </div>
+
+  <div class="hud">
+    <header class="top">
+      <div class="brand">
+        <span class="mark">SWATH</span>
+        <span class="rev">REV 0.1</span>
+        <a class="rev" href="http://127.0.0.1:8790">Himalayan observatory ↗</a>
+      </div>
+      <div class="status-line">
+        <span class="badge" id="live-badge"><i class="pip"></i> WEBHOOKS LIVE</span>
+        <span class="badge mock" id="env-badge">MOCK</span>
+        <time id="clock" datetime="">00:00:00Z</time>
+      </div>
+      <div class="funds" id="funds">
+        <span class="funds-label">REMAINING</span>
+        <span class="funds-val">—</span>
+      </div>
+    </header>
+
+    <aside class="sheet" aria-label="Tasking">
+      <p class="sheet-kicker">[ FLEET TASK ]</p>
+      <p class="hint">Click the earth. You do not pick a satellite. The scheduler does.</p>
+      <label>LAT
+        <input id="lat" type="number" step="0.0001" value="32.8801" />
+      </label>
+      <label>LON
+        <input id="lon" type="number" step="0.0001" value="-117.2340" />
+      </label>
+      <label>MODE
+        <select id="mode">
+          <option value="SPOTLIGHT">SPOTLIGHT · 1 m</option>
+          <option value="SPOTLIGHT_FINE">SPOTLIGHT_FINE · 0.5 m</option>
+          <option value="SPOTLIGHT_EXTENDED_DWELL" selected>DWELL · CSI / VID / ATR</option>
+          <option value="SPOTLIGHT_EXTENDED_DWELL_PRECISE">DWELL PRECISE · 0.25 m</option>
+          <option value="STRIPMAP">STRIPMAP · 3 m</option>
+          <option value="SCAN">SCAN · 15 m</option>
+          <option value="SCAN_WIDE">SCAN_WIDE · 27 m</option>
+        </select>
+      </label>
+      <div class="row">
+        <label>PRIORITY
+          <select id="priority">
+            <option value="COMMERCIAL">COMMERCIAL</option>
+            <option value="BACKGROUND">BACKGROUND</option>
+          </select>
+        </label>
+        <label>SLA
+          <select id="sla">
+            <option value="SLA_8H">8H</option>
+            <option value="SLA_3H">3H</option>
+            <option value="SLA_1H">1H</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>LOOK
+          <select id="look">
+            <option value="ANY">ANY</option>
+            <option value="LEFT">LEFT</option>
+            <option value="RIGHT">RIGHT</option>
+          </select>
+        </label>
+        <label>PASS
+          <select id="pass">
+            <option value="ANY">ANY</option>
+            <option value="ASCENDING">ASC</option>
+            <option value="DESCENDING">DESC</option>
+          </select>
+        </label>
+      </div>
+      <label class="check">
+        <input id="atr" type="checkbox" checked />
+        DC-ATR detect &amp; classify
+      </label>
+      <p class="price" id="price">PRICE · —</p>
+      <p class="feas" id="feas"></p>
+      <button type="button" id="fire">TASK FLEET</button>
+      <p class="err" id="err" hidden></p>
+    </aside>
+
+    <section class="tasks" aria-label="Tasks">
+      <p class="sheet-kicker">[ TASKS ]</p>
+      <ol id="task-list"></ol>
+    </section>
+
+    <section class="tape" aria-label="Webhook tape">
+      <p class="sheet-kicker">[ CALLBACK TAPE ]</p>
+      <p class="hint" id="tape-empty">No callbacks yet. This desk does not poll. Status moves when ICEYE (or the mock) POSTs.</p>
+      <ol id="tape-list"></ol>
+    </section>
+  </div>
+
+  <p class="legal">Not affiliated with ICEYE. Synthetic collects. Webhook-first.</p>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="/console.js"></script>
+</body>
+</html>

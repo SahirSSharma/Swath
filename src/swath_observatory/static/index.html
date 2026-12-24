@@ -1,0 +1,291 @@
+<!doctype html>
+<!-- THESIS: Put dated landscape evidence beside the history that gives it meaning.
+OWN-WORLD: Swath's charcoal surfaces, square controls, fine rules and clear operational typography.
+STORY: Choose a region, compare observations, inspect sources, record a qualified interpretation.
+FIRST VIEWPORT: Geographic index at left, dominant satellite map in the center, sourced chronology at right.
+FORM: Extension of the existing map-led Swath desk. Real imagery supplies the visual identity. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swath · Archive</title>
+    <link rel="stylesheet" href="/static/vendor/leaflet.css" />
+    <link rel="stylesheet" href="/static/observatory.css" />
+    <link rel="stylesheet" href="/static/site-nav.css" />
+    <script defer src="/static/vendor/leaflet.js"></script>
+    <script defer src="/static/observatory.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#workspace">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Swath home"
+        ><svg viewBox="0 0 28 28" aria-hidden="true">
+          <path
+            d="M2 19 13 2h5L7 19zm8 7L21 9h5L15 26z"
+            fill="currentColor"
+          /></svg
+        >swath</a
+      >
+      <nav class="site-nav" aria-label="Sections"><a href="explorer.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>Explore</span></a><a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 19.5 9 8.5l4 6.5 2.5-4 6 8.5z"/></svg><span>Archive</span></a><a href="evidence.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Evidence</span></a></nav>
+      <button id="export" class="export" title="Download this region as JSON">Export</button>
+    </header>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Regions">
+        <div id="region-list"></div>
+        <div class="rail-section">
+          <nav aria-label="Views">
+            <button class="view-button active" data-view="explore">
+              <span aria-hidden="true">◉</span> Map
+            </button>
+            <button class="view-button" data-view="compare">
+              <span aria-hidden="true">◧</span> Compare
+            </button>
+            <button class="view-button" data-view="scenarios">
+              <span aria-hidden="true">⌁</span> Scenarios
+            </button>
+            <button class="view-button" data-view="notebook">
+              <span aria-hidden="true">▤</span> Notes
+              <span id="note-count"></span>
+            </button>
+          </nav>
+        </div>
+      </aside>
+      <main id="workspace">
+        <div class="workspace-heading">
+          <h1 id="region-title">Siachen</h1>
+        </div>
+        <div id="app-status" role="status" aria-live="polite">Loading…</div>
+        <section id="map-view" aria-label="Map">
+          <div class="map-toolbar">
+            <label class="toggle"
+              ><input id="glacier-toggle" type="checkbox" checked /><span
+                class="legend-line ice"
+              ></span>
+              Glacier outlines<span id="glacier-years"></span></label
+            >
+            <button id="fit-region">Fit region</button>
+          </div>
+          <div class="map-wrap">
+            <div id="map" aria-label="Satellite map"></div>
+            <div class="map-caption"><strong id="map-date">Loading…</strong></div>
+            <div id="compare-divider" hidden></div>
+            <div id="map-empty" hidden>Imagery starts 2018.</div>
+          </div>
+          <div id="compare-controls" hidden>
+            <div class="compare-selects">
+              <label>Before<select id="before-scene"></select></label
+              ><label>After<select id="after-scene"></select></label>
+            </div>
+            <label class="swipe-label"
+              >Split<input
+                id="swipe"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Before/after split"
+            /></label>
+            <p class="fine">Snow, cloud and shadow can look like change.</p>
+          </div>
+          <div class="time-controls">
+            <div class="time-heading">
+              <span>Up to</span><output id="cutoff-label">2024</output>
+            </div>
+            <input
+              id="year"
+              aria-label="Show up to year"
+              type="range"
+              min="1949"
+              max="2024"
+              value="2024"
+            />
+            <div class="year-ticks"><span>1949</span><span>2024</span></div>
+            <div id="scene-shortcuts" class="scene-shortcuts"></div>
+          </div>
+          <div class="evidence-footer">
+            <span id="coverage"></span
+            ><button
+              id="scene-details-toggle"
+              class="text-button"
+              aria-expanded="false"
+              aria-controls="sources"
+            >
+              Sources &amp; limits
+            </button>
+          </div>
+          <div id="sources" class="details-surface" hidden>
+            <div id="scene-details"></div>
+            <ul>
+              <li><b>Background:</b> static NASA terrain, not dated imagery.</li>
+              <li><b>Imagery:</b> Sentinel-2. Blank areas have no coverage.</li>
+              <li>
+                <b>Outlines:</b> latest GLIMS record per glacier before the
+                cutoff; some are decades old.
+              </li>
+              <li>
+                The dashed box is a study area, not a border. No military sites
+                or live movements are mapped.
+              </li>
+            </ul>
+            <p>
+              <a
+                href="https://www.glims.org/glacierdata/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GLIMS / NSIDC</a
+              >
+              ·
+              <a
+                href="https://earth-search.aws.element84.com/v1"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Earth Search</a
+              >
+            </p>
+            <p class="fine">Not affiliated with ICEYE.</p>
+          </div>
+        </section>
+        <section
+          id="scenarios-view"
+          class="content-view"
+          hidden
+          aria-labelledby="scenario-title"
+        >
+          <div class="section-intro">
+            <h2 id="scenario-title" class="sr-only">Scenarios</h2>
+            <p>Hypothetical glacier-area index, starting at 100.</p>
+          </div>
+          <div class="scenario-controls">
+            <label
+              >Annual change <output id="rate-value">0%</output
+              ><input
+                id="rate"
+                aria-label="Annual change"
+                type="range"
+                min="-5"
+                max="5"
+                step="0.1"
+                value="0" /></label
+            ><label
+              >Rate variation
+              <output id="spread-value">±1 pp</output
+              ><input
+                id="spread"
+                aria-label="Rate variation"
+                type="range"
+                min="0"
+                max="3"
+                step="0.1"
+                value="1" /></label
+            ><label
+              >Horizon <output id="horizon-value">10 years</output
+              ><input
+                id="horizon"
+                aria-label="Horizon"
+                type="range"
+                min="1"
+                max="30"
+                value="10"
+            /></label>
+          </div>
+          <svg
+            id="scenario-chart"
+            role="img"
+            aria-label="Hypothetical glacier-area index over time"
+            viewBox="0 0 740 290"
+          ></svg>
+          <div id="scenario-result" role="status"></div>
+          <p class="fine">
+            Not a forecast: your rates, not fitted to data. Shading isn't a
+            confidence interval.
+          </p>
+        </section>
+        <section
+          id="notebook-view"
+          class="content-view"
+          hidden
+          aria-labelledby="notebook-title"
+        >
+          <div class="section-intro">
+            <h2 id="notebook-title" class="sr-only">Notes</h2>
+            <p>Saved on this computer. Included in Export.</p>
+            <p class="fine">Confidence is your judgement, not a probability.</p>
+          </div>
+          <form id="note-form">
+            <label
+              >Title<input name="title" required minlength="3" maxlength="160"
+            /></label>
+            <div class="form-row">
+              <label
+                >Type<select name="kind">
+                  <option value="observation">Observation</option>
+                  <option value="reported">Reported claim</option>
+                  <option value="hypothesis">Hypothesis</option>
+                </select></label
+              ><label
+                >Confidence<select name="confidence" title="Your judgement, not a probability">
+                  <option value="low">Low</option>
+                  <option value="medium">Medium</option>
+                  <option value="high">High</option>
+                </select></label
+              >
+            </div>
+            <label
+              >Note<textarea
+                name="text"
+                required
+                minlength="5"
+                maxlength="3000"
+                rows="4"
+                placeholder="What it shows, what it doesn't, other explanations"
+              ></textarea>
+            </label>
+            <div class="form-row">
+              <label
+                >Date<input
+                  name="observed_date"
+                  type="date"
+                  max="2024-12-31"
+                  required
+                  value="2024-12-31" /></label
+              ><label
+                >Image<select name="scene_id" id="note-scene"></select
+              ></label>
+            </div>
+            <label
+              >Event<select name="event_id" id="note-event"></select
+            ></label>
+            <label
+              >Source URL <span class="fine">(required for claims)</span
+              ><input name="source_url" type="url" placeholder="https://…"
+            /></label>
+            <button type="submit" class="primary">Save</button
+            ><span id="note-feedback" role="status"></span>
+          </form>
+          <div id="notes-list"></div>
+        </section>
+      </main>
+      <aside class="context-panel" aria-label="Timeline">
+        <div class="context-heading">
+          <h2>Timeline</h2>
+        </div>
+        <label class="search-label"
+          ><span class="sr-only">Search events</span
+          ><input id="search" type="search" placeholder="Search"
+        /></label>
+        <div class="filters" role="group" aria-label="Filter events">
+          <button data-category="all" class="active">All</button
+          ><button data-category="politics">Politics</button
+          ><button data-category="military">Military</button
+          ><button data-category="cryosphere">Ice & water</button>
+        </div>
+        <div class="context-count"><span id="event-count"></span></div>
+        <div id="events-list"></div>
+        <div id="event-detail" hidden></div>
+        <p class="context-note">
+          Selected events, not a full record. Shared timing isn't causation.
+        </p>
+      </aside>
+    </div>
+  </body>
+</html>

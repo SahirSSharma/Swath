@@ -1,0 +1,19 @@
+{
+  "origin": "synthetic",
+  "provenance": "Hand-authored test fixture for the Swath review workflow. All detections, positions, vessel identifiers and AIS reports are fictional. These points were not detected in the ICEYE imagery.",
+  "detections": [
+    {"id":"D-01","time":"2026-02-11T10:00:00Z","lat":28.032,"lon":-16.72,"note":"One nearby timely AIS candidate."},
+    {"id":"D-02","time":"2026-02-11T10:00:00Z","lat":28.016,"lon":-16.695,"note":"Two nearby vessel candidates."},
+    {"id":"D-03","time":"2026-02-11T10:00:00Z","lat":28.003,"lon":-16.73,"note":"Only a stale nearby AIS report."},
+    {"id":"D-04","time":"2026-02-11T10:00:00Z","lat":27.99,"lon":-16.681,"note":"No nearby AIS evidence."},
+    {"id":"D-05","time":"2026-02-11T10:00:00Z","lat":28.041,"lon":-16.677,"note":"Shares a candidate with another detection."},
+    {"id":"D-06","time":"2026-02-11T10:00:00Z","lat":28.042,"lon":-16.676,"note":"Shares a candidate with another detection."}
+  ],
+  "ais": [
+    {"id":"A-01","vessel":"DEMO-ALPHA","time":"2026-02-11T09:58:00Z","lat":28.0325,"lon":-16.7195},
+    {"id":"A-02","vessel":"DEMO-BRAVO","time":"2026-02-11T09:59:00Z","lat":28.0165,"lon":-16.694},
+    {"id":"A-03","vessel":"DEMO-CHARLIE","time":"2026-02-11T10:02:00Z","lat":28.0155,"lon":-16.6955},
+    {"id":"A-04","vessel":"DEMO-DELTA","time":"2026-02-11T08:00:00Z","lat":28.0031,"lon":-16.7302},
+    {"id":"A-05","vessel":"DEMO-ECHO","time":"2026-02-11T10:00:00Z","lat":28.0415,"lon":-16.6765}
+  ]
+}

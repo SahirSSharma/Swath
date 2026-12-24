@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "featured": "panama",
+ "sites": [
+  {
+   "id": "tenerife",
+   "name": "Los Cristianos, Tenerife",
+   "country": "Spain",
+   "data": "data/ships/tenerife-ships.json",
+   "bounds": [
+    -16.750237154150195,
+    28.018223492378812,
+    -16.6802371541502,
+    28.08322456599178
+   ],
+   "passes": 19,
+   "pass_label": "night",
+   "first": "2026-02-11T02:13:04.543Z",
+   "last": "2026-03-01T02:13:52.975Z",
+   "most_vessels": 9
+  },
+  {
+   "id": "panama",
+   "name": "Panama Canal anchorage",
+   "country": "Panama",
+   "data": "data/ships/panama-ships.json",
+   "bounds": [
+    -79.62999999999998,
+    8.769999999999998,
+    -79.46,
+    8.929999999999998
+   ],
+   "passes": 2,
+   "pass_label": "image",
+   "first": "2025-11-07T03:33:28.002Z",
+   "last": "2026-08-17T08:50:20.405Z",
+   "most_vessels": 134
+  },
+  {
+   "id": "raslaffan",
+   "name": "Ras Laffan LNG port",
+   "country": "Qatar",
+   "data": "data/ships/raslaffan-ships.json",
+   "bounds": [
+    51.51,
+    25.839999999999996,
+    51.67999999999999,
+    25.959999999999997
+   ],
+   "passes": 1,
+   "pass_label": "image",
+   "first": "2025-11-09T09:44:52.734Z",
+   "last": "2025-11-09T09:44:52.734Z",
+   "most_vessels": 70
+  },
+  {
+   "id": "malacca",
+   "name": "Strait of Malacca",
+   "country": "Malaysia",
+   "data": "data/ships/malacca-ships.json",
+   "bounds": [
+    101.21999999999998,
+    2.6200000000000006,
+    101.39999999999999,
+    2.8100000000000005
+   ],
+   "passes": 1,
+   "pass_label": "image",
+   "first": "2026-02-04T04:17:27.433Z",
+   "last": "2026-02-04T04:17:27.433Z",
+   "most_vessels": 17
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore Strait",
+   "country": "Singapore",
+   "data": "data/ships/singapore-ships.json",
+   "bounds": [
+    103.61999999999999,
+    1.1700000000000002,
+    103.8,
+    1.2999999999999996
+   ],
+   "passes": 1,
+   "pass_label": "image",
+   "first": "2026-08-27T15:36:34.29Z",
+   "last": "2026-08-27T15:36:34.29Z",
+   "most_vessels": 332
+  },
+  {
+   "id": "rotterdam",
+   "name": "Port of Rotterdam",
+   "country": "Netherlands",
+   "data": "data/ships/rotterdam-ships.json",
+   "bounds": [
+    4.099999999999999,
+    51.920999999999985,
+    4.19,
+    51.97799999999999
+   ],
+   "passes": 2,
+   "pass_label": "image",
+   "first": "2024-09-04T00:35:46.824Z",
+   "last": "2026-08-17T11:05:20.471Z",
+   "most_vessels": 104
+  },
+  {
+   "id": "losangeles",
+   "name": "Los Angeles and Long Beach",
+   "country": "United States",
+   "data": "data/ships/losangeles-ships.json",
+   "bounds": [
+    -118.29000000000002,
+    33.7,
+    -118.14,
+    33.78999999999999
+   ],
+   "passes": 2,
+   "pass_label": "image",
+   "first": "2026-08-27T08:29:55.918Z",
+   "last": "2026-08-27T08:46:45.633Z",
+   "most_vessels": 109
+  },
+  {
+   "id": "sandiego",
+   "name": "San Diego Bay",
+   "country": "United States",
+   "data": "data/ships/sandiego-ships.json",
+   "bounds": [
+    -117.25000000000001,
+    32.61999999999999,
+    -117.1,
+    32.73
+   ],
+   "passes": 1,
+   "pass_label": "image",
+   "first": "2026-08-26T22:07:47.34Z",
+   "last": "2026-08-26T22:07:47.34Z",
+   "most_vessels": 32
+  },
+  {
+   "id": "hongkong",
+   "name": "Hong Kong, Ma Wan channel",
+   "country": "China",
+   "data": "data/ships/hongkong-ships.json",
+   "bounds": [
+    114.04,
+    22.318999999999996,
+    114.108,
+    22.383000000000003
+   ],
+   "passes": 1,
+   "pass_label": "image",
+   "first": "2025-11-08T20:41:40.57Z",
+   "last": "2025-11-08T20:41:40.57Z",
+   "most_vessels": 56
+  },
+  {
+   "id": "bosphorus",
+   "name": "Bosphorus, Istanbul",
+   "country": "T\u00fcrkiye",
+   "data": "data/ships/bosphorus-ships.json",
+   "bounds": [
+    29.021999999999995,
+    41.059999999999995,
+    29.101,
+    41.12
+   ],
+   "passes": 1,
+   "pass_label": "image",
+   "first": "2026-04-21T20:15:04.851Z",
+   "last": "2026-04-21T20:15:04.851Z",
+   "most_vessels": 8
+  },
+  {
+   "id": "oresund",
+   "name": "\u00d8resund strait",
+   "country": "Denmark / Sweden",
+   "data": "data/ships/oresund-ships.json",
+   "bounds": [
+    12.62,
+    55.53,
+    12.96,
+    55.669999999999995
+   ],
+   "passes": 2,
+   "pass_label": "image",
+   "first": "2025-10-24T22:41:03.069Z",
+   "last": "2025-11-05T20:47:51.562Z",
+   "most_vessels": 26
+  },
+  {
+   "id": "oban",
+   "name": "Oban Airport and Connel",
+   "country": "United Kingdom",
+   "data": "data/ships/oban-ships.json",
+   "bounds": [
+    -5.416,
+    56.4402,
+    -5.3645,
+    56.471799999999995
+   ],
+   "passes": 45,
+   "pass_label": "image",
+   "first": "2024-05-04T15:43:43.021Z",
+   "last": "2026-04-20T13:51:36.845Z",
+   "most_vessels": 17
+  },
+  {
+   "id": "goldengate",
+   "name": "Golden Gate, San Francisco",
+   "country": "United States",
+   "data": "data/ships/goldengate-ships.json",
+   "bounds": [
+    -122.51500000000001,
+    37.78999999999999,
+    -122.442,
+    37.848
+   ],
+   "passes": 1,
+   "pass_label": "image",
+   "first": "2025-11-11T13:57:21.421Z",
+   "last": "2025-11-11T13:57:21.421Z",
+   "most_vessels": 12
+  }
+ ]
+}

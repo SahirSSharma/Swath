@@ -1,0 +1,524 @@
+{
+ "schema_version": 1,
+ "site": "oresund",
+ "based_on": {
+  "file": "data/ships/oresund-ships.json",
+  "generated_at": "2026-10-07T11:26:20.308174+00:00"
+ },
+ "source": {
+  "title": "Danish Maritime Authority, historical AIS data",
+  "url": "https://www.dma.dk/safety-at-sea/navigational-information/ais-data",
+  "terms_url": "https://www.dma.dk/safety-at-sea/navigational-information/ais-data/ais-data-management-policy-",
+  "license": "Free access under the Danish act on the re-use of public sector information (act no. 596 of 24 June 2005). Data must not be combined to identify persons; DMA does not guarantee its correctness. Used here only for identity-free labels and counts."
+ },
+ "credit": "Danish Maritime Authority",
+ "match_rule": {
+  "radius_m": 50,
+  "per_length_m": 0.5,
+  "default_length_m": 20,
+  "per_shift_m": 0.25,
+  "per_dead_reckoned_m": 0.1,
+  "window_min": 5.0,
+  "interpolate_max_s": 600,
+  "stationary_below_kn": 0.5,
+  "stationary_max_s": 900,
+  "stationary_apart_max_m": 50,
+  "track_edge_m": 500,
+  "uncertain_min_speed_ms": 2.0,
+  "course_as_heading_min_kn": 1,
+  "coverage": {
+   "vessels": 5,
+   "within_s": 60
+  },
+  "fixed": {
+   "point_m": 100,
+   "area_m": 150,
+   "repeat_m": 40,
+   "islet_max_km2": 1.0
+  }
+ },
+ "summary": {
+  "score": 0.6,
+  "detections": 47,
+  "matched": 3,
+  "unmatched": 4,
+  "fixed": 40,
+  "fixed_near": {
+   "islet": 20,
+   "shore": 19,
+   "structure": 1
+  },
+  "match_distance_m": {
+   "median": 52,
+   "max": 85
+  },
+  "matched_on": {
+   "shifted": 2
+  },
+  "moving_matches": [
+   {
+    "shift_m": 320.0,
+    "to_shifted_m": 52,
+    "to_unshifted_m": 332
+   },
+   {
+    "shift_m": 280.0,
+    "to_shifted_m": 23,
+    "to_unshifted_m": 301
+   }
+  ],
+  "vessels_on_water": 2,
+  "vessels_seen": 2,
+  "vessels_seen_any_score": 2,
+  "vessels_off_water": 21,
+  "by_length": [
+   {
+    "band": "50-100 m",
+    "on_water": 1,
+    "seen": 1,
+    "seen_any": 1
+   },
+   {
+    "band": "100-200 m",
+    "on_water": 1,
+    "seen": 1,
+    "seen_any": 1
+   }
+  ],
+  "control": {
+   "offset_s": 600,
+   "matched": [
+    0,
+    0
+   ]
+  }
+ },
+ "passes": [
+  {
+   "datetime": "2025-10-24T22:41:03.069Z",
+   "coverage": true,
+   "tiles": [
+    {
+     "product": "ICEYE_U3CH2X_20251024T224054Z_6733326_X50_SLF",
+     "time": "2025-10-24T22:41:03.069Z",
+     "coverage": true,
+     "vessels_reporting": 93
+    },
+    {
+     "product": "ICEYE_U3CH3E_20251024T224112Z_6733323_X50_SLF",
+     "time": "2025-10-24T22:41:19.963Z",
+     "coverage": true,
+     "vessels_reporting": 98
+    },
+    {
+     "product": "ICEYE_U3CHJE_20251024T224128Z_6733324_X50_SLF",
+     "time": "2025-10-24T22:41:35.701Z",
+     "coverage": true,
+     "vessels_reporting": 94
+    },
+    {
+     "product": "ICEYE_U3CH4Z_20251024T224144Z_6733322_X50_SLF",
+     "time": "2025-10-24T22:41:51.925Z",
+     "coverage": true,
+     "vessels_reporting": 98
+    },
+    {
+     "product": "ICEYE_U3CHHH_20251024T224203Z_6733325_X50_SLF",
+     "time": "2025-10-24T22:42:11.926Z",
+     "coverage": true,
+     "vessels_reporting": 94
+    }
+   ],
+   "detections": [
+    {
+     "i": 0,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 1,
+     "ais": "matched",
+     "distance_m": 52
+    },
+    {
+     "i": 2,
+     "ais": "matched",
+     "distance_m": 85
+    },
+    {
+     "i": 3,
+     "ais": "fixed",
+     "near": "structure"
+    },
+    {
+     "i": 4,
+     "ais": "unmatched"
+    },
+    {
+     "i": 5,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 6,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 7,
+     "ais": "unmatched"
+    },
+    {
+     "i": 8,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 9,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 10,
+     "ais": "unmatched"
+    },
+    {
+     "i": 11,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 12,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 13,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 14,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 15,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 16,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 17,
+     "ais": "matched",
+     "distance_m": 23
+    },
+    {
+     "i": 18,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 19,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 20,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 21,
+     "ais": "unmatched"
+    },
+    {
+     "i": 22,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 23,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 24,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 25,
+     "ais": "fixed",
+     "near": "structure"
+    },
+    {
+     "i": 26,
+     "ais": "unmatched"
+    },
+    {
+     "i": 27,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 28,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 29,
+     "ais": "fixed",
+     "near": "shore"
+    }
+   ],
+   "vessels": {
+    "on_water": 2,
+    "seen": 2,
+    "seen_any": 2,
+    "off_water": 21,
+    "uncertain_near_finds": 0,
+    "by_length": [
+     {
+      "band": "50-100 m",
+      "on_water": 1,
+      "seen": 1,
+      "seen_any": 1
+     },
+     {
+      "band": "100-200 m",
+      "on_water": 1,
+      "seen": 1,
+      "seen_any": 1
+     }
+    ]
+   }
+  },
+  {
+   "datetime": "2025-11-05T20:47:51.562Z",
+   "coverage": true,
+   "tiles": [
+    {
+     "product": "ICEYE_U3CH4Z_20251105T204747Z_6914850_X42_SLF3L",
+     "time": "2025-11-05T20:47:51.562Z",
+     "coverage": true,
+     "vessels_reporting": 89
+    }
+   ],
+   "detections": [
+    {
+     "i": 0,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 1,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 2,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 3,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 4,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 5,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 6,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 7,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 8,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 9,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 10,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 11,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 12,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 13,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 14,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 15,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 16,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 17,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 18,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 19,
+     "ais": "unmatched"
+    },
+    {
+     "i": 20,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 21,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 22,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 23,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 24,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 25,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 26,
+     "ais": "unmatched"
+    },
+    {
+     "i": 27,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 28,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 29,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 30,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 31,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 32,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 33,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 34,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 35,
+     "ais": "fixed",
+     "near": "mark"
+    },
+    {
+     "i": 36,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 37,
+     "ais": "unmatched"
+    },
+    {
+     "i": 38,
+     "ais": "fixed",
+     "near": "bridge"
+    }
+   ],
+   "vessels": {
+    "on_water": 0,
+    "seen": 0,
+    "seen_any": 0,
+    "off_water": 0,
+    "uncertain_near_finds": 0,
+    "by_length": []
+   }
+  }
+ ],
+ "limitations": [
+  "A detection is a vessel-like radar return, not an identified vessel. \"No AIS match\" means no vessel broadcasting AIS was within the match distance at the image time; it is not evidence that a ship switched AIS off.",
+  "Small boats need not carry AIS, Class B is optional for leisure craft, shore receivers miss reports, and the detector makes false alarms on rocks, buoys, bridges and waves.",
+  "\"Fixed\" means near the mapped shore, an islet or rock, a sea mark or AIS aid to navigation, a pier, platform or turbine, or a bridge, or found at the same spot in another image; nobody has checked what the object is.",
+  "AIS positions are interpolated to each radar tile's aperture time. Moving ships are also matched where the radar would show them, shifted along the satellite track by about slant range / satellite speed x line-of-sight speed.",
+  "Vessel counts are AIS vessels on the searched water (the water mask, 15 m off shore, inside a tile with coverage). Vessels moored at quays are outside it.",
+  "Only identity-free labels and counts are published: no MMSI, IMO, ship name, call sign or vessel position."
+ ]
+}

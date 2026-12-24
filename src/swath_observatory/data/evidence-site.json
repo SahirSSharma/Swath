@@ -1,0 +1,493 @@
+{
+  "id": "tenerife-south-coast",
+  "name": "Tenerife \u00b7 Los Cristianos",
+  "bbox": [
+    -16.74,
+    28.02,
+    -16.67,
+    28.085
+  ],
+  "license": "CC-BY-4.0",
+  "attribution": "Contains modified ICEYE SAR Open Data, \u00a9 ICEYE, CC BY 4.0.",
+  "catalog_url": "https://iceye-open-data-catalog.s3.amazonaws.com/collections/iceye-sar-stack-tenerife.json",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "retrieved_at": "2026-09-29T23:18:00.858407+00:00",
+  "pairs": [
+    {
+      "id": "tenerife-pair-8807573_8798324",
+      "before": "2026-02-11T02:13:04.543Z",
+      "after": "2026-02-12T02:13:07.236Z",
+      "source_images": [
+        "ICEYE_ETH0SV_20260211T021259Z_8798324_X53_SM",
+        "ICEYE_ETH0SV_20260212T021302Z_8807573_X53_SM"
+      ],
+      "source_metadata": [
+        {
+          "rel": "collection",
+          "href": "../../../../collections/iceye-sar-stack-tenerife.json",
+          "type": "application/json",
+          "title": "Tenerife Stack"
+        },
+        {
+          "rel": "derived_from",
+          "href": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SV_20260212T021302Z_8807573_X53_SM.json",
+          "type": "application/geo+json",
+          "title": "Source image 8807573"
+        },
+        {
+          "rel": "derived_from",
+          "href": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SV_20260211T021259Z_8798324_X53_SM.json",
+          "type": "application/geo+json",
+          "title": "Source image 8798324"
+        }
+      ],
+      "assets": {
+        "before": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8807573_8798324/ICEYE-amplitude_geo-20260211-8798324.tif",
+          "preview": "data/tenerife-pair-8807573_8798324-before.png",
+          "sha256": "cde0d1b87240b30a0208efbaff4184345bdabb4a93a5710bbafae3bb69fdb6b0",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "after": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8807573_8798324/ICEYE-amplitude_geo-20260212-8807573.tif",
+          "preview": "data/tenerife-pair-8807573_8798324-after.png",
+          "sha256": "d4c1cd748afc78db3614b2ef5646ff23731abfa324e03d1c034bb80c087f7386",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "change": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8807573_8798324/ICEYE-CCA_geo-20260212_20260211-8807573_8798324.tif",
+          "preview": "data/tenerife-pair-8807573_8798324-change.png",
+          "sha256": "3ba7f6488ee0f1a1d1036535d7aed4a22b6f79164d9cff4866e9a8228185a8dd",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "coherence": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8807573_8798324/ICEYE-coherence_geo-20260212_20260211-8807573_8798324.tif",
+          "preview": "data/tenerife-pair-8807573_8798324-coherence.png",
+          "sha256": "f659848063e96cad0491571bc2e6d33d7ee52201d74f6a25596e359f8dd18d84",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        }
+      },
+      "bounds": [
+        [
+          28.02,
+          -16.74
+        ],
+        [
+          28.085,
+          -16.67
+        ]
+      ],
+      "quality": "Common preview grid derived from provider ground control points; absolute accuracy and subpixel alignment not independently validated.",
+      "georegistration": {
+        "method": "SIFT + RANSAC affine match of the before preview to the 19-night GRD median registered to the OpenStreetMap coastline; correction applied to source GCPs",
+        "inliers": 175,
+        "matches": 181
+      }
+    },
+    {
+      "id": "tenerife-pair-8871777_8865667",
+      "before": "2026-02-18T02:13:24.026Z",
+      "after": "2026-02-19T02:13:26.986Z",
+      "source_images": [
+        "ICEYE_ETH0ST_20260218T021319Z_8865667_X53_SM",
+        "ICEYE_ETH0SK_20260219T021322Z_8871777_X53_SM"
+      ],
+      "source_metadata": [
+        {
+          "rel": "collection",
+          "href": "../../../../collections/iceye-sar-stack-tenerife.json",
+          "type": "application/json",
+          "title": "Tenerife Stack"
+        },
+        {
+          "rel": "derived_from",
+          "href": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260219T021322Z_8871777_X53_SM.json",
+          "type": "application/geo+json",
+          "title": "Source image 8871777"
+        },
+        {
+          "rel": "derived_from",
+          "href": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0ST_20260218T021319Z_8865667_X53_SM.json",
+          "type": "application/geo+json",
+          "title": "Source image 8865667"
+        }
+      ],
+      "assets": {
+        "before": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8871777_8865667/ICEYE-amplitude_geo-20260218-8865667.tif",
+          "preview": "data/tenerife-pair-8871777_8865667-before.png",
+          "sha256": "3ba53490523e9699e7832afb2e5a311d0d023c12f62749851d46f563dc99b7e6",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "after": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8871777_8865667/ICEYE-amplitude_geo-20260219-8871777.tif",
+          "preview": "data/tenerife-pair-8871777_8865667-after.png",
+          "sha256": "86094ce52257d0d8b4af0252dde5102fef5100c0dd35f5a8ef17ea4f955161c2",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "change": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8871777_8865667/ICEYE-CCA_geo-20260219_20260218-8871777_8865667.tif",
+          "preview": "data/tenerife-pair-8871777_8865667-change.png",
+          "sha256": "ccc9a72d40e12d0bcf1c42a4a86655c9947b82fefb0bc2cc11206fbad1274ae9",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "coherence": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8871777_8865667/ICEYE-coherence_geo-20260219_20260218-8871777_8865667.tif",
+          "preview": "data/tenerife-pair-8871777_8865667-coherence.png",
+          "sha256": "306ca2cce2141777450390a734b2ab57bbd9eb6f80a7887540f627ee9cfde00e",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        }
+      },
+      "bounds": [
+        [
+          28.02,
+          -16.74
+        ],
+        [
+          28.085,
+          -16.67
+        ]
+      ],
+      "quality": "Common preview grid derived from provider ground control points; absolute accuracy and subpixel alignment not independently validated.",
+      "georegistration": {
+        "method": "SIFT + RANSAC affine match of the before preview to the 19-night GRD median registered to the OpenStreetMap coastline; correction applied to source GCPs",
+        "inliers": 186,
+        "matches": 190
+      }
+    },
+    {
+      "id": "tenerife-pair-8992815_8980777",
+      "before": "2026-02-25T02:13:41.052Z",
+      "after": "2026-02-26T02:13:44.762Z",
+      "source_images": [
+        "ICEYE_ETH0SS_20260225T021336Z_8980777_X53_SM",
+        "ICEYE_ETH0SK_20260226T021339Z_8992815_X53_SM"
+      ],
+      "source_metadata": [
+        {
+          "rel": "collection",
+          "href": "../../../../collections/iceye-sar-stack-tenerife.json",
+          "type": "application/json",
+          "title": "Tenerife Stack"
+        },
+        {
+          "rel": "derived_from",
+          "href": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260226T021339Z_8992815_X53_SM.json",
+          "type": "application/geo+json",
+          "title": "Source image 8992815"
+        },
+        {
+          "rel": "derived_from",
+          "href": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SS_20260225T021336Z_8980777_X53_SM.json",
+          "type": "application/geo+json",
+          "title": "Source image 8980777"
+        }
+      ],
+      "assets": {
+        "before": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8992815_8980777/ICEYE-amplitude_geo-20260225-8980777.tif",
+          "preview": "data/tenerife-pair-8992815_8980777-before.png",
+          "sha256": "5da7fd822f58a6412b9fac6088cc697879b5c71e6ca5be1d37bd1b007cd163b4",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "after": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8992815_8980777/ICEYE-amplitude_geo-20260226-8992815.tif",
+          "preview": "data/tenerife-pair-8992815_8980777-after.png",
+          "sha256": "52f70df03154e952989ee24b7a7a7d3a2778764b1b856166a1c720511d3efc85",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "change": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8992815_8980777/ICEYE-CCA_geo-20260226_20260225-8992815_8980777.tif",
+          "preview": "data/tenerife-pair-8992815_8980777-change.png",
+          "sha256": "5d23a297a579f0230418b34d5cf7941b44b388d86a7b6298fb5273e9330e9eba",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        },
+        "coherence": {
+          "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/stacks/tenerife/pairs/8992815_8980777/ICEYE-coherence_geo-20260226_20260225-8992815_8980777.tif",
+          "preview": "data/tenerife-pair-8992815_8980777-coherence.png",
+          "sha256": "6fba0716e7e4fd11a1199989c82791f80b45e6d4a90c82963b8ef86209cd76de",
+          "valid_fraction": 1.0,
+          "source_crs": "EPSG:4326",
+          "source_gcps": 4,
+          "width": 900,
+          "height": 900,
+          "preview_crs": "EPSG:3857",
+          "source_dimensions": [
+            44660,
+            15100
+          ],
+          "source_dtype": "uint8"
+        }
+      },
+      "bounds": [
+        [
+          28.02,
+          -16.74
+        ],
+        [
+          28.085,
+          -16.67
+        ]
+      ],
+      "quality": "Common preview grid derived from provider ground control points; absolute accuracy and subpixel alignment not independently validated.",
+      "georegistration": {
+        "method": "SIFT + RANSAC affine match of the before preview to the 19-night GRD median registered to the OpenStreetMap coastline; correction applied to source GCPs",
+        "inliers": 171,
+        "matches": 173
+      }
+    }
+  ],
+  "processing": "ICEYE-provided 8-bit amplitude, Colorized Change of Amplitude and coherence display products; bounded native source window, then GCP warp to a shared EPSG:3857 grid with bilinear resampling and a 900 \u00d7 900 crop. No new change detector, radiometric calibration, or displacement estimate. Pair GCPs are corrected against the coastline-registered GRD stack (the provider corner GCPs misplace this crop by about 5 km).",
+  "timeline": [
+    {
+      "id": "ICEYE_ETH0SV_20260211T021259Z_8798324_X53_SM",
+      "datetime": "2026-02-11T02:13:04.543Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SV_20260211T021259Z_8798324_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SV_20260212T021302Z_8807573_X53_SM",
+      "datetime": "2026-02-12T02:13:07.236Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SV_20260212T021302Z_8807573_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0ST_20260213T021305Z_8818363_X53_SM",
+      "datetime": "2026-02-13T02:13:10.039Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0ST_20260213T021305Z_8818363_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0ST_20260214T021307Z_8833917_X53_SM",
+      "datetime": "2026-02-14T02:13:12.965Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0ST_20260214T021307Z_8833917_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0ST_20260215T021311Z_8845141_X53_SM",
+      "datetime": "2026-02-15T02:13:16.009Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0ST_20260215T021311Z_8845141_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SS_20260216T021313Z_8850410_X53_SM",
+      "datetime": "2026-02-16T02:13:18.976Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SS_20260216T021313Z_8850410_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0ST_20260217T021316Z_8858968_X53_SM",
+      "datetime": "2026-02-17T02:13:21.407Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0ST_20260217T021316Z_8858968_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0ST_20260218T021319Z_8865667_X53_SM",
+      "datetime": "2026-02-18T02:13:24.026Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0ST_20260218T021319Z_8865667_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SK_20260219T021322Z_8871777_X53_SM",
+      "datetime": "2026-02-19T02:13:26.986Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260219T021322Z_8871777_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SK_20260220T021324Z_8887186_X53_SM",
+      "datetime": "2026-02-20T02:13:29.537Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260220T021324Z_8887186_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SK_20260221T021326Z_8911540_X53_SM",
+      "datetime": "2026-02-21T02:13:31.842Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260221T021326Z_8911540_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SK_20260222T021329Z_8934050_X53_SM",
+      "datetime": "2026-02-22T02:13:34.461Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260222T021329Z_8934050_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SK_20260223T021332Z_8955624_X53_SM",
+      "datetime": "2026-02-23T02:13:37.049Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260223T021332Z_8955624_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SK_20260224T021333Z_8969467_X53_SM",
+      "datetime": "2026-02-24T02:13:38.948Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260224T021333Z_8969467_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SS_20260225T021336Z_8980777_X53_SM",
+      "datetime": "2026-02-25T02:13:41.052Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SS_20260225T021336Z_8980777_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0SK_20260226T021339Z_8992815_X53_SM",
+      "datetime": "2026-02-26T02:13:44.762Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0SK_20260226T021339Z_8992815_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0TW_20260227T021343Z_9004927_X53_SM",
+      "datetime": "2026-02-27T02:13:48.198Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0TW_20260227T021343Z_9004927_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0TW_20260228T021345Z_9024068_X53_SM",
+      "datetime": "2026-02-28T02:13:50.924Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/02/ICEYE_ETH0TW_20260228T021345Z_9024068_X53_SM.json"
+    },
+    {
+      "id": "ICEYE_ETH0TY_20260301T021347Z_9040941_X53_SM",
+      "datetime": "2026-03-01T02:13:52.975Z",
+      "platform": "ICEYE-X53",
+      "mode": "stripmap",
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/03/ICEYE_ETH0TY_20260301T021347Z_9040941_X53_SM.json"
+    }
+  ],
+  "limitations": [
+    "Historical observations, not live monitoring.",
+    "Preview intensity and color are display values, not calibrated physical measurements.",
+    "Dark coherence may reflect water, vegetation, geometry, noise, or change; it does not identify a cause.",
+    "Common-grid resampling does not prove subpixel co-registration.",
+    "Review locations are manually selected, not automated detections."
+  ]
+}

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swath"
+version = "0.1.0"
+description = "Satellite imagery explorer, historical archive and simulated ICAS fleet desk"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "httpx>=0.27.0",
+  "pydantic>=2.9.0",
+  "pydantic-settings>=2.5.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+observatory = [
+  "rasterio>=1.4.0",
+  "pillow>=11.0.0",
+]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.24.0",
+]
+
+[project.scripts]
+swath-mock = "mock_icas.__main__:main"
+swath-console = "swath_console.__main__:main"
+swath-observatory = "swath_observatory.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+swath_console = ["static/*"]
+swath_observatory = ["static/*", "static/vendor/*", "static/vendor/images/*", "data/*", "data/ships/*", "data/finds/*/*", "data/finds/*/*/*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["src"]
+testpaths = ["tests"]

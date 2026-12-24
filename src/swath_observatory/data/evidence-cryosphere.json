@@ -1,0 +1,77 @@
+{
+  "scenes": [
+    {
+      "id": "ICEYE_TWR46H_20251109T082956Z_6982525_X55_SLP3L",
+      "region": "siachen",
+      "datetime": "2025-11-09T08:30:03.95Z",
+      "mode": "spotlight",
+      "platform": "ICEYE-X55",
+      "bbox": [
+        77.4020209831763,
+        35.542653335429925,
+        77.47867887343196,
+        35.60528141198362
+      ],
+      "bounds": [
+        [
+          35.542653335429925,
+          77.4020209831763
+        ],
+        [
+          35.60528141198362,
+          77.47867887343196
+        ]
+      ],
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2025/11/ICEYE_TWR46H_20251109T082956Z_6982525_X55_SLP3L.json",
+      "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/spot-precise/ICEYE_TWR46H_20251109T082956Z_6982525_X55_SLP3L/ICEYE_TWR46H_20251109T082956Z_6982525_X55_SLP3L_QLK.tif",
+      "preview": "data/evidence-siachen-sar.png",
+      "sha256": "b2699a03f59408badca0bf51c0d5eafd64d4a4eeb62df73ead2973939e6799da",
+      "valid_fraction": 0.516879,
+      "source_gcps": 100,
+      "preview_crs": "EPSG:3857",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "id": "ICEYE_TWPTFB_20251109T083031Z_6982526_X55_SLEDP",
+      "region": "ladakh",
+      "datetime": "2025-11-09T08:30:42.852Z",
+      "mode": "spotlight",
+      "platform": "ICEYE-X55",
+      "bbox": [
+        78.13866306763931,
+        34.73762620207967,
+        78.19791445642497,
+        34.78652416696679
+      ],
+      "bounds": [
+        [
+          34.73762620207967,
+          78.13866306763931
+        ],
+        [
+          34.78652416696679,
+          78.19791445642497
+        ]
+      ],
+      "metadata_url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2025/11/ICEYE_TWPTFB_20251109T083031Z_6982526_X55_SLEDP.json",
+      "source_url": "https://iceye-open-data-catalog.s3.amazonaws.com/data/dwell-precise/ICEYE_TWPTFB_20251109T083031Z_6982526_X55_SLEDP/ICEYE_TWPTFB_20251109T083031Z_6982526_X55_SLEDP_QLK.tif",
+      "preview": "data/evidence-ladakh-sar.png",
+      "sha256": "fc4be4a88272b182755b215e2f5f2761e708852959858d3d692a7950776813e8",
+      "valid_fraction": 0.848402,
+      "source_gcps": 100,
+      "preview_crs": "EPSG:3857",
+      "width": 900,
+      "height": 900
+    }
+  ],
+  "retrieved_at": "2026-09-29T22:53:29.544896+00:00",
+  "attribution": "Contains modified ICEYE SAR Open Data, \u00a9 ICEYE, CC BY 4.0.",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "processing": "Provider quicklooks warped using supplied geographic control points to EPSG:3857, bilinear resampling, 900 \u00d7 900 previews.",
+  "limitations": [
+    "One 2025 SAR observation per area, not a time series or glacier-motion estimate.",
+    "GLIMS outlines retain their own earlier dates; they do not delineate the glacier on the SAR acquisition date.",
+    "Radar layover, shadow, snow and debris can complicate interpretation. No glacier-front measurements or validated forecasts."
+  ]
+}

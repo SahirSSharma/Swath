@@ -1,0 +1,339 @@
+{
+ "rules": "Labeled by eye before any model output existed, from 2x-enlarged stretched chips. Positive: compact bright target on open water with a vessel-like signature, clear of shore and structures. Ignore: pier tips, faint/streaked or ambiguous returns (neither credited nor penalized). Everything else in a chip is negative. Chip B (commercial port quays) was excluded as too ambiguous to label.",
+ "chip_size": 400,
+ "chips": {
+  "A-20260211": {
+   "date": "20260211",
+   "origin": [
+    700,
+    1250
+   ],
+   "positives": [
+    [
+     1014,
+     1475
+    ],
+    [
+     992,
+     1488
+    ],
+    [
+     926,
+     1525
+    ],
+    [
+     993,
+     1524
+    ],
+    [
+     1037,
+     1527
+    ]
+   ],
+   "ignore": [
+    [
+     866,
+     1425
+    ],
+    [
+     928,
+     1439
+    ],
+    [
+     886,
+     1427
+    ],
+    [
+     893,
+     1531
+    ]
+   ]
+  },
+  "C-20260211": {
+   "date": "20260211",
+   "origin": [
+    250,
+    1650
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "D-20260211": {
+   "date": "20260211",
+   "origin": [
+    150,
+    350
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "A-20260214": {
+   "date": "20260214",
+   "origin": [
+    700,
+    1250
+   ],
+   "positives": [],
+   "ignore": [
+    [
+     855,
+     1427
+    ],
+    [
+     839,
+     1438
+    ],
+    [
+     934,
+     1440
+    ],
+    [
+     827,
+     1457
+    ]
+   ]
+  },
+  "C-20260214": {
+   "date": "20260214",
+   "origin": [
+    250,
+    1650
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "D-20260214": {
+   "date": "20260214",
+   "origin": [
+    150,
+    350
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "A-20260217": {
+   "date": "20260217",
+   "origin": [
+    700,
+    1250
+   ],
+   "positives": [],
+   "ignore": [
+    [
+     918,
+     1425
+    ],
+    [
+     853,
+     1430
+    ],
+    [
+     839,
+     1438
+    ],
+    [
+     938,
+     1449
+    ],
+    [
+     978,
+     1489
+    ],
+    [
+     832,
+     1496
+    ]
+   ]
+  },
+  "C-20260217": {
+   "date": "20260217",
+   "origin": [
+    250,
+    1650
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "D-20260217": {
+   "date": "20260217",
+   "origin": [
+    150,
+    350
+   ],
+   "positives": [],
+   "ignore": [
+    [
+     506,
+     730
+    ]
+   ]
+  },
+  "A-20260220": {
+   "date": "20260220",
+   "origin": [
+    700,
+    1250
+   ],
+   "positives": [],
+   "ignore": [
+    [
+     858,
+     1422
+    ],
+    [
+     925,
+     1432
+    ],
+    [
+     840,
+     1436
+    ],
+    [
+     1008,
+     1487
+    ],
+    [
+     1034,
+     1487
+    ],
+    [
+     1027,
+     1503
+    ],
+    [
+     1024,
+     1538
+    ]
+   ]
+  },
+  "C-20260220": {
+   "date": "20260220",
+   "origin": [
+    250,
+    1650
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "D-20260220": {
+   "date": "20260220",
+   "origin": [
+    150,
+    350
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "A-20260224": {
+   "date": "20260224",
+   "origin": [
+    700,
+    1250
+   ],
+   "positives": [
+    [
+     997,
+     1477
+    ],
+    [
+     981,
+     1492
+    ],
+    [
+     1001,
+     1503
+    ],
+    [
+     944,
+     1504
+    ],
+    [
+     979,
+     1514
+    ],
+    [
+     1026,
+     1514
+    ]
+   ],
+   "ignore": [
+    [
+     847,
+     1453
+    ],
+    [
+     926,
+     1438
+    ],
+    [
+     848,
+     1509
+    ]
+   ]
+  },
+  "C-20260224": {
+   "date": "20260224",
+   "origin": [
+    250,
+    1650
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "D-20260224": {
+   "date": "20260224",
+   "origin": [
+    150,
+    350
+   ],
+   "positives": [],
+   "ignore": []
+  },
+  "A-20260228": {
+   "date": "20260228",
+   "origin": [
+    700,
+    1250
+   ],
+   "positives": [],
+   "ignore": [
+    [
+     934,
+     1441
+    ]
+   ]
+  },
+  "C-20260228": {
+   "date": "20260228",
+   "origin": [
+    250,
+    1650
+   ],
+   "positives": [],
+   "ignore": [
+    [
+     329,
+     1804
+    ],
+    [
+     538,
+     1840
+    ]
+   ]
+  },
+  "D-20260228": {
+   "date": "20260228",
+   "origin": [
+    150,
+    350
+   ],
+   "positives": [],
+   "ignore": [
+    [
+     330,
+     650
+    ]
+   ]
+  }
+ }
+}

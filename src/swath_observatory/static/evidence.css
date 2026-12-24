@@ -1,0 +1,45 @@
+.evidence-shell{display:grid;grid-template-columns:205px minmax(0,1fr) 310px;min-height:calc(100vh - 110px)}
+.evidence-shell.planning #evidence-main{grid-column:2/-1}
+.evidence-rail{padding:28px 18px;border-right:1px solid var(--rule)}
+.evidence-rail nav{display:grid;gap:5px}.evidence-rail nav button{text-align:left;padding:12px 10px;border:0;background:transparent;color:var(--mute)}
+.evidence-rail nav button[aria-pressed="true"]{color:var(--ink);background:var(--rule)}
+#evidence-main{min-width:0;padding:28px;max-width:1500px;width:100%;margin:auto;align-self:start}
+#workspace-message{min-height:38px;padding:9px 24px;font-size:12px;border-bottom:1px solid var(--rule);color:var(--mute)}
+/* The bar speaks only for loading, errors and an export: empty, it takes no room. */
+#workspace-message:empty{display:none}
+#review-subject:empty{display:none}
+#workspace-message.error,#review-feedback.error,#import-status.error{color:#ffb1a8}
+.evidence-shell h1{font-size:30px}.evidence-shell .workspace-heading{align-items:start;gap:14px;margin-bottom:15px}
+.intro{font-size:14px;line-height:1.7;color:var(--mute);max-width:75ch;margin-bottom:20px}
+.controls{display:grid;gap:14px;margin:18px 0}.controls.two{grid-template-columns:1fr 1fr}.controls.three{grid-template-columns:repeat(3,1fr)}
+.evidence-shell label{display:block;font-size:12px;color:var(--mute)}.evidence-shell label>input,.evidence-shell label>select,.evidence-shell label>textarea{margin-top:6px}
+.evidence-map-wrap{position:relative;height:clamp(390px,54vh,760px);border:1px solid var(--rule);overflow:hidden;background:#202527}
+.evidence-map{height:100%;background:#202527}
+/* Swipe mode: which side of the map is which (the before image is clipped to the left); clear of the zoom buttons */
+.side-label{position:absolute;top:12px;z-index:450;background:var(--panel);padding:5px 9px;font-size:12px;pointer-events:none}
+.side-label.before{left:12px}.side-label.after{right:56px}
+.image-divider{position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--ink);z-index:460;pointer-events:none}
+.layer-note{font-size:12px;color:var(--gold);line-height:1.7;margin:15px 0;max-width:90ch}
+.evidence-actions{display:flex;gap:16px;align-items:center;margin:15px 0;flex-wrap:wrap}
+.gate-error{font-size:12px;color:#ffb1a8;margin:-6px 0 0}.gate-error:empty{display:none}
+.timeline-head{font-size:12px;color:var(--mute);margin:16px 0 0}
+.evidence-footer-line{padding:14px 24px;border-top:1px solid var(--rule);font-size:11px;color:var(--mute)}
+.evidence-shell details{border-top:1px solid var(--rule);margin-top:24px;padding:16px 0;font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+.evidence-shell details p{margin:12px 0}.evidence-shell summary{cursor:pointer;color:var(--ink)}
+.timeline{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 20px;margin-top:18px}.timeline li{padding:9px 0;border-bottom:1px solid var(--rule);font-size:12px}
+.source-dl{display:grid;grid-template-columns:115px minmax(0,1fr);gap:8px 15px;font-size:12px;overflow-wrap:anywhere;margin:18px 0}.source-dl dt{color:var(--mute)}.source-dl dd{margin:0}
+.review-panel{padding:30px 20px;border-left:1px solid var(--rule);min-width:0}.review-panel h2{font-size:22px;margin-bottom:12px}.review-panel h3{font-size:14px;border-top:1px solid var(--rule);margin-top:28px;padding-top:20px}
+.review-panel label{margin-bottom:15px}.review-panel .controls{gap:8px}.review-panel .primary{width:100%}.review-panel .intro{font-size:12px;overflow-wrap:anywhere}.review-panel form>p{font-size:12px;margin-top:12px}
+.storage-note{font-size:12px;color:var(--mute);line-height:1.7;margin-top:16px}.review-entry{padding:16px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}.review-entry p{font-size:14px;white-space:pre-wrap;margin:8px 0}.review-entry small{font-size:11px;color:var(--mute)}.review-entry strong{font-size:14px}
+.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-weight:400;color:var(--mute)}tr.selected{background:var(--panel)}.match-detail{font-size:14px;padding:18px 0;line-height:1.8;overflow-wrap:anywhere}.match-detail ul{padding-left:18px}
+.maritime-wrap{height:310px}.map-legend{font-size:12px;color:var(--mute);margin:10px 0 20px}.legend-detection{color:var(--ice)}.legend-ais{color:var(--gold);margin-left:15px}.map-point-label{background:var(--ground);color:var(--ink);border:1px solid var(--mute);border-radius:0;box-shadow:none;font-size:11px}
+.evidence-shell .checkbox-control{display:flex;align-items:center;gap:10px;padding-top:16px}.checkbox-control input{margin:0!important}
+/* "Split" and its slider on one line, as on the Archive (the block label rule above would drop the slider below its baseline). */
+.evidence-shell .swipe-label{display:flex;align-items:center;gap:12px}.evidence-shell .swipe-label>input{margin:0;flex:1}
+.plan-result{margin:24px 0;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:14px;line-height:1.9}.plan-result h2{font-size:22px;margin-bottom:10px}.plan-result p{font-size:14px;color:var(--mute)}
+#planning-panel{max-width:950px}#cryo-source{font-size:12px}.review-pin{border-radius:0!important;background:transparent!important}
+@media(min-width:1800px){.evidence-shell{grid-template-columns:230px minmax(0,1fr) 350px}#evidence-main{padding:32px 38px}.review-panel{padding:32px 26px}}
+@media(max-width:1150px){.evidence-shell{grid-template-columns:175px minmax(0,1fr)}.review-panel{grid-column:2;border-left:0;border-top:1px solid var(--rule)}.evidence-rail{grid-row:1/span 2}.review-panel form{max-width:700px}#evidence-main{padding:24px 20px}}
+/* Two date-time pickers side by side are wider than a phone: stacked below 420 px. */
+@media(max-width:420px){.controls.datetimes{grid-template-columns:1fr}}
+@media(max-width:650px){.evidence-shell{display:block}.evidence-rail{padding:10px 14px;border-right:0;border-bottom:1px solid var(--rule)}.evidence-rail nav{display:flex;overflow-x:auto;margin:0;gap:4px}.evidence-rail nav button{white-space:nowrap;font-size:12px;padding:12px 8px}#evidence-main{padding:22px 15px}.evidence-shell h1{font-size:30px}.workspace-heading .tag{font-size:10px;white-space:nowrap}.evidence-map-wrap{height:380px}.maritime-wrap{height:280px}.controls.three{grid-template-columns:1fr}.controls.two{gap:9px}.side-label{font-size:11px;top:8px}.side-label.before{left:8px}.review-panel{padding:24px 16px}.source-dl{grid-template-columns:90px minmax(0,1fr)}.topbar{gap:10px}.export{font-size:12px}}

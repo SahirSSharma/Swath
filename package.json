@@ -1,0 +1,8 @@
+{
+  "name": "swath",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "python3 scripts/build_pages.py && node --test tests/*.cjs"
+  }
+}

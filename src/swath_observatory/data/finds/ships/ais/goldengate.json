@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "site": "goldengate",
+ "based_on": {
+  "file": "data/ships/goldengate-ships.json",
+  "generated_at": "2026-10-08T09:02:36.802577+00:00"
+ },
+ "source": {
+  "title": "NOAA Office for Coastal Management and BOEM, MarineCadastre.gov AIS (U.S. Coast Guard)",
+  "url": "https://noaaocm.blob.core.windows.net/ais/csv2/csv2025/index.html",
+  "terms_url": "https://coast.noaa.gov/data/marinecadastre/ais/faq.pdf",
+  "license": "Generally considered public domain (U.S. Coast Guard NAIS, Level C historical data). Intended for coastal and ocean planning purposes only, not regulatory or enforcement use, and not for purposes other than those intended for the disclosure; no fee may be charged. Derived products may be released with the source cited. Used here, free of charge, only for identity-free labels and counts; no AIS report is redistributed."
+ },
+ "credit": "NOAA and BOEM, MarineCadastre.gov",
+ "match_rule": {
+  "radius_m": 50,
+  "per_length_m": 0.5,
+  "default_length_m": 20,
+  "per_shift_m": 0.25,
+  "per_dead_reckoned_m": 0.1,
+  "window_min": 10.0,
+  "interpolate_max_s": 900,
+  "stationary_below_kn": 0.5,
+  "stationary_max_s": 900,
+  "stationary_apart_max_m": 50,
+  "track_edge_m": 500,
+  "uncertain_min_speed_ms": 2.0,
+  "course_as_heading_min_kn": 1,
+  "coverage": {
+   "vessels": 5,
+   "within_s": 60
+  },
+  "fixed": {
+   "point_m": 100,
+   "area_m": 150,
+   "repeat_m": 40,
+   "islet_max_km2": 1.0
+  }
+ },
+ "summary": {
+  "score": 0.6,
+  "detections": 12,
+  "matched": 1,
+  "unmatched": 2,
+  "fixed": 9,
+  "fixed_near": {
+   "islet": 5,
+   "shore": 4
+  },
+  "match_distance_m": {
+   "median": 74,
+   "max": 74
+  },
+  "matched_on": {
+   "unshifted": 1
+  },
+  "moving_matches": [
+   {
+    "shift_m": 10.0,
+    "to_shifted_m": 85,
+    "to_unshifted_m": 74
+   }
+  ],
+  "vessels_on_water": 1,
+  "vessels_seen": 1,
+  "vessels_seen_any_score": 1,
+  "vessels_off_water": 5,
+  "by_length": [
+   {
+    "band": "20-50 m",
+    "on_water": 1,
+    "seen": 1,
+    "seen_any": 1
+   }
+  ],
+  "control": {
+   "offset_s": 600,
+   "matched": [
+    0,
+    0
+   ]
+  }
+ },
+ "passes": [
+  {
+   "datetime": "2025-11-11T13:57:21.421Z",
+   "coverage": true,
+   "tiles": [
+    {
+     "product": "ICEYE_9Q8ZHU_20251111T135712Z_7025759_X49_SLED",
+     "time": "2025-11-11T13:57:21.421Z",
+     "coverage": true,
+     "vessels_reporting": 48
+    }
+   ],
+   "detections": [
+    {
+     "i": 0,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 1,
+     "ais": "matched",
+     "distance_m": 74
+    },
+    {
+     "i": 2,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 3,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 4,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 5,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 6,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 7,
+     "ais": "unmatched"
+    },
+    {
+     "i": 8,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 9,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 10,
+     "ais": "unmatched"
+    },
+    {
+     "i": 11,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 12,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 13,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 14,
+     "ais": "fixed",
+     "near": "bridge"
+    },
+    {
+     "i": 15,
+     "ais": "unmatched"
+    },
+    {
+     "i": 16,
+     "ais": "unmatched"
+    },
+    {
+     "i": 17,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 18,
+     "ais": "fixed",
+     "near": "shore"
+    },
+    {
+     "i": 19,
+     "ais": "unmatched"
+    },
+    {
+     "i": 20,
+     "ais": "fixed",
+     "near": "islet"
+    },
+    {
+     "i": 21,
+     "ais": "unmatched"
+    }
+   ],
+   "vessels": {
+    "on_water": 1,
+    "seen": 1,
+    "seen_any": 1,
+    "off_water": 5,
+    "uncertain_near_finds": 0,
+    "by_length": [
+     {
+      "band": "20-50 m",
+      "on_water": 1,
+      "seen": 1,
+      "seen_any": 1
+     }
+    ]
+   }
+  }
+ ],
+ "limitations": [
+  "A detection is a vessel-like radar return, not an identified vessel. \"No AIS match\" means no vessel broadcasting AIS was within the match distance at the image time; it is not evidence that a ship switched AIS off.",
+  "Small boats need not carry AIS, Class B is optional for leisure craft, shore receivers miss reports, and the detector makes false alarms on rocks, buoys, bridges and waves.",
+  "\"Fixed\" means near the mapped shore, an islet or rock, a sea mark or AIS aid to navigation, a pier, platform or turbine, or a bridge, or found at the same spot in another image; nobody has checked what the object is.",
+  "AIS positions are interpolated to each radar tile's aperture time. Moving ships are also matched where the radar would show them, shifted along the satellite track by about slant range / satellite speed x line-of-sight speed.",
+  "Vessel counts are AIS vessels on the searched water (the water mask, 15 m off shore, inside a tile with coverage). Vessels moored at quays are outside it.",
+  "Only identity-free labels and counts are published: no MMSI, IMO, ship name, call sign or vessel position."
+ ]
+}

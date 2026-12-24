@@ -1,0 +1,16 @@
+/* One navigation for every page: the same three places, the same icons, the same spot.
+   Wide screens: icon + label in the header. Phones: a fixed bottom tab bar, like a mobile app. */
+.site-nav{display:flex;align-items:stretch;gap:4px;margin-left:auto;font-family:inherit}
+.site-nav a{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;color:#a9a9a9;text-decoration:none;font-size:13px;font-weight:500;line-height:1;transition:background-color .15s,color .15s}
+.site-nav a:hover{color:#fff;background:#262626}
+.site-nav a[aria-current=page]{color:#fff;background:#262626}
+.site-nav svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.site-nav a[aria-current=page] svg{stroke-width:2.3}
+@media(max-width:720px){
+  .site-nav{position:fixed;z-index:3000;left:0;right:0;bottom:0;margin:0;gap:0;justify-content:space-around;background:#111111f7;border-top:1px solid #2c2c2c;padding:4px 6px calc(4px + env(safe-area-inset-bottom));backdrop-filter:blur(8px)}
+  .site-nav a{flex:1;flex-direction:column;gap:4px;padding:7px 4px 6px;border-radius:12px;font-size:10px;font-weight:500;justify-content:center}
+  .site-nav a[aria-current=page]{background:none;color:#fff}
+  .site-nav a:hover{background:none}
+  .site-nav svg{width:24px;height:24px}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+}

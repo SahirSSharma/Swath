@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "kind": "slicks",
+ "featured": "tenerife",
+ "sites": [
+  {
+   "id": "tenerife",
+   "name": "Los Cristianos, Tenerife",
+   "country": "Spain",
+   "data": "data/finds/slicks/tenerife.json",
+   "bounds": [
+    -16.750237154150195,
+    28.018223492378812,
+    -16.6802371541502,
+    28.08322456599178
+   ],
+   "passes": 15,
+   "pass_label": "night",
+   "first": "2026-02-11T02:13:04.543Z",
+   "last": "2026-03-01T02:13:52.975Z",
+   "most": 5
+  }
+ ]
+}

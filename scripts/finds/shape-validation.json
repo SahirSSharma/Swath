@@ -1,0 +1,78 @@
+{
+ "ais": {
+  "sources": [
+   {
+    "title": "Danish Maritime Authority, historical AIS data",
+    "credit": "Danish Maritime Authority",
+    "url": "https://www.dma.dk/safety-at-sea/navigational-information/ais-data",
+    "terms_url": "https://www.dma.dk/safety-at-sea/navigational-information/ais-data/ais-data-management-policy-",
+    "license": "Free access under the Danish act on the re-use of public sector information (act no. 596 of 24 June 2005). Data must not be combined to identify persons; DMA does not guarantee its correctness. Used here only for an identity-free length check (counts and medians)."
+   },
+   {
+    "title": "NOAA Office for Coastal Management and BOEM, MarineCadastre.gov AIS (U.S. Coast Guard)",
+    "credit": "NOAA and BOEM, MarineCadastre.gov",
+    "url": "https://noaaocm.blob.core.windows.net/ais/csv2/csv2025/index.html",
+    "terms_url": "https://coast.noaa.gov/data/marinecadastre/ais/faq.pdf",
+    "license": "Generally considered public domain (U.S. Coast Guard NAIS, Level C historical data). Intended for coastal and ocean planning purposes only, not regulatory or enforcement use, and not for purposes other than those intended for the disclosure; no fee may be charged. Derived products may be released with the source cited. Used here, free of charge, only for an identity-free length check (counts and medians); no AIS report is redistributed."
+   }
+  ],
+  "images": [
+   {
+    "site": "goldengate",
+    "place": "Golden Gate",
+    "datetime": "2025-11-11T13:57:21.421Z",
+    "detections": 22,
+    "vessels_in_view": 6,
+    "matched": 1
+   },
+   {
+    "site": "oresund",
+    "place": "Øresund strait",
+    "datetime": "2025-10-24T22:41:03.069Z",
+    "detections": 30,
+    "vessels_in_view": 22,
+    "matched": 2
+   },
+   {
+    "site": "oresund",
+    "place": "Øresund strait",
+    "datetime": "2025-11-05T20:47:51.562Z",
+    "detections": 39,
+    "vessels_in_view": 0,
+    "matched": 0
+   }
+  ],
+  "vessels_in_view": 28,
+  "rule": {
+   "stationary_below_kn": 1.0,
+   "radius_m": "stationary 50, moving 150 (after the predicted azimuth shift), plus half the AIS length"
+  },
+  "stationary": {
+   "matched": 0,
+   "measured": 0,
+   "classed": 0,
+   "same_class": 0,
+   "longer": 0
+  },
+  "moving": {
+   "matched": 3,
+   "measured": 1,
+   "classed": 0,
+   "same_class": 0,
+   "longer": 1
+  }
+ },
+ "repeat": {
+  "pairs": 14,
+  "places": [
+   "Panama Canal anchorage",
+   "Ras Laffan LNG port",
+   "Strait of Malacca"
+  ],
+  "median_abs_diff_m": 8,
+  "p90_abs_diff_m": 20,
+  "axis_pairs": 14,
+  "median_axis_diff_deg": 2,
+  "p90_axis_diff_deg": 14
+ }
+}
